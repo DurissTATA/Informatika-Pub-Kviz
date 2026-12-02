@@ -1,10 +1,9 @@
 Tim 1: Ljubljan Milošević, Jadran Zec, Luka Ivanda
-
 Tim 2: Jadranka Ilić, Vuk Ziber, Jona Benkotić
-Tim 3- Jagoda Slavenac, Ljubica Mila Draganić, Dora Etlabora
-Tim 4: Kapetan :Luka Milić, Lovre Radišić, Noa Sučija
+Tim 3: Jagoda Slavenac, Ljubica Mila Draganić, Dora Etlabora
+Tim 4: Luka Milić, Lovre Radišić, Noa Sučija
 Tim 5: Marta Ivandić, Luka Perić, Matija Janjevac
-Tim 6:
+
 
 #1. rupa,prazan red izmedju neka dva reda podataka npr. 1 i 2
 #2. sta ako nam posalje bez dvotocke al sa crtom,npr 3
