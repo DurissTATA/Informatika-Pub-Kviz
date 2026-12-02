@@ -1,0 +1,31 @@
+# import
+with open ("pubkviz.txt", "rt", encoding = "utf-8") as datoteka:
+    sadržaj = datoteka.readlines()
+
+timovi = {}
+rezutati = {}
+trenutno_kolo = ""
+
+for red in sadržaj:
+    red2 = red.strip()
+    dijelovi = red2.split(":")
+# odvajanje praznih redova zbog izgleda i snalaženja
+    if red2 == "":
+        continue
+    if red2.startswith("Kolo" or "kolo"):
+        trenutno_kolo = red2.replace(":", "").strip()
+        rezultati[trenutno_kolo] = {}
+
+    else:
+        dijelovi = red2.split(":")
+        naziv = dijelovi[0].strip()
+        podatak = dijelovi[1].strip()
+        
+    
+    naziv = dijelovi[0].strip()
+    imena = [ime.strip() for ime in dijelovi[1].split(",") ]
+    timovi[naziv] = imena
+
+for naziv, imena in timovi.items():
+    print(naziv, "=", imena)
+    print("Kapetan: ", imena[0])
