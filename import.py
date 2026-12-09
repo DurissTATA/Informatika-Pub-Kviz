@@ -16,6 +16,7 @@ for red in sadržaj:
 for naziv, imena in timovi.items():
     print(naziv, "=", imena)
     print("Kapetan: ", imena[0])
+    # popravljen kod, provjeri
     
 #Kod vam ne radi evo sta mi ispise : Traceback (most recent call last):
   #File "C:/Users/jakov/OneDrive/Radna površina/Informatika projekt/Import.py", line 9, in <module>
