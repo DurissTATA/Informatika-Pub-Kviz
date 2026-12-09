@@ -5,10 +5,13 @@ with open ("pubkviz.txt", "rt", encoding = "utf-8") as datoteka:
 timovi = {}
 for red in sadržaj:
     red2 = red.strip()
-    dijelovi = red2.split(":")
+    if not red2 or ":" not in red2:
+        continue
+    dijelovi = red2.split(":",1)
     naziv = dijelovi[0].strip()
-    imena = [ime.strip() for ime in dijelovi[1].split(",") ]
-    timovi[naziv] = imena
+    imena = [ime.strip() for ime in dijelovi[1].split(",") if ime.strip() ]
+    if naziv and imena:
+        timovi[naziv] = imena
 
 for naziv, imena in timovi.items():
     print(naziv, "=", imena)
